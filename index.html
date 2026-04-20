@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EdTech Student Portal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="logo">
+                <div class="logo-icon">E</div>
+                <h2>EdTech University</h2>
+            </div>
+            <nav class="nav-menu">
+                <a href="#" class="nav-item active">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+                    Dashboard
+                </a>
+                <a href="#" class="nav-item">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+                    My Courses
+                </a>
+                <a href="#" class="nav-item">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+                    Grades
+                </a>
+                <a href="#" class="nav-item">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                    Schedule
+                </a>
+                <a href="#" class="nav-item">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+                    Announcements
+                </a>
+            </nav>
+            <div class="user-profile">
+                <div class="avatar">JS</div>
+                <div class="user-info">
+                    <h4>John Student</h4>
+                    <p>Computer Science BCA</p>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="top-nav">
+                <div class="search-bar">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                    <input type="text" placeholder="Search courses, assignments...">
+                </div>
+                <div class="top-actions">
+                    <button class="icon-btn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
+                    </button>
+                </div>
+            </header>
+
+            <div class="dashboard">
+                <div class="welcome-banner">
+                    <div class="banner-content">
+                        <h1>Welcome back, John! 👋</h1>
+                        <p>You have 2 pending assignments due this week. Keep up the great work.</p>
+                        <button class="primary-btn">View Assignments</button>
+                    </div>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <h3>Current GPA</h3>
+                        <div class="value">3.8</div>
+                        <div class="trend positive">↑ 0.2 from last semester</div>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Credits Completed</h3>
+                        <div class="value">84</div>
+                        <div class="trend">out of 120 required</div>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Overall Attendance</h3>
+                        <div class="value">92%</div>
+                        <div class="trend positive">↑ 2% this month</div>
+                    </div>
+                </div>
+
+                <div class="courses-preview">
+                    <h2>Enrolled Courses</h2>
+                    <div class="course-list">
+                        <div class="course-card">
+                            <div class="course-img db"></div>
+                            <div class="course-info">
+                                <h4>CS 401 - Advanced Database Systems</h4>
+                                <p>Prof. Alan Turing</p>
+                                <div class="progress-bar"><div class="fill" style="width: 75%"></div></div>
+                            </div>
+                        </div>
+                        <div class="course-card">
+                            <div class="course-img we"></div>
+                            <div class="course-info">
+                                <h4>CS 305 - Web Engineering</h4>
+                                <p>Prof. Ada Lovelace</p>
+                                <div class="progress-bar"><div class="fill" style="width: 45%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="courses-preview">
+                    <h2>Recent Marks</h2>
+                    <div class="course-list">
+                        <div class="course-card">
+                            <div class="course-img marks-img">A</div>
+                            <div class="course-info">
+                                <div style="display: flex; justify-content: space-between; align-items: center;">
+                                    <h4>Midterm Exam</h4>
+                                    <span class="mark-badge green">92/100</span>
+                                </div>
+                                <p>CS 401 - Database Systems</p>
+                            </div>
+                        </div>
+                        <div class="course-card">
+                            <div class="course-img marks-img">B</div>
+                            <div class="course-info">
+                                <div style="display: flex; justify-content: space-between; align-items: center;">
+                                    <h4>Project Beta</h4>
+                                    <span class="mark-badge yellow">85/100</span>
+                                </div>
+                                <p>CS 305 - Web Engineering</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Floating Chatbot Widget -->
+    <div class="chatbot-wrapper">
+        <button id="chatbot-toggle" class="chatbot-toggle">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+        </button>
+
+        <div class="chat-container closed" id="chat-container">
+            <header class="chat-header">
+                <div class="header-info">
+                    <h1>IT Support Desk</h1>
+                    <p>EdOps Assistant</p>
+                </div>
+                <div class="header-actions">
+                    <div class="status-indicator">
+                        <span class="dot"></span> Online
+                    </div>
+                    <button id="close-chat" class="close-btn">&times;</button>
+                </div>
+            </header>
+            
+            <main class="chat-box" id="chat-box">
+                <!-- Messages will be injected here -->
+            </main>
+            
+            <footer class="input-area">
+                <form id="chat-form">
+                    <input type="text" id="user-input" placeholder="e.g. 'Show system status'..." autocomplete="off" required>
+                    <button type="submit" id="send-btn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M22 2L11 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M22 2L15 22L11 13L2 9L22 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </form>
+            </footer>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
